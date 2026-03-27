@@ -13,7 +13,7 @@
     "express": "^4.16.4",
     "express-handlebars": "^3.0.0",
     "fs": "0.0.1-security",
-    "handlebars": "4.5.3",
+    "handlebars": "4.7.9",
     "jsonwebtoken": "^8.5.1",
     "method-override": "^3.0.0",
     "moment": "^2.24.0",
